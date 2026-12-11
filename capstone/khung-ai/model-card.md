@@ -1,6 +1,6 @@
 # Model card · DriverFast v2
 
-> Lab 10 bước 5, nộp ở Checkpoint 2. Theo Mitchell và cộng sự (2019), thêm bản tóm tắt cho ứng viên. Thay mọi “…”.
+> Lab 10 bước 5, nộp ở Checkpoint 2. Theo Mitchell và cộng sự (2019), kèm bản tóm tắt cho ứng viên và kết quả kiểm định nâng cao.
 > Số liệu lấy từ `ket-qua/v2-mo-hinh.json` và `ket-qua/v2-cong-bang.md`. Chạy `python3 scripts/kiem_model_card.py`.
 
 ## 1. Chi tiết mô hình
@@ -47,6 +47,7 @@
 
 ## 8. Cân nhắc đạo đức
 
+- Kiểm định nâng cao đã chạy: giao thoa Nữ × NOI_THANH (n = 55) có impact ratio 0.78, KTC bootstrap 95% [0.54, 1.15], chưa đủ để kết luận chắc chắn bất lợi hay đạt; Nữ × TINH_LAN_CAN (n = 19, 1.9%) bị loại khỏi tỷ số theo quy tắc bài tập nhưng vẫn báo cáo tỷ lệ duyệt v2 0.68. Tập Rashomon có 20 mô hình, DI giới 0.92–1.00 và 119/977 hồ sơ đổi quyết định giữa mô hình. Gánh nặng tăng điểm của nhóm tỉnh lân cận giảm từ 13.42 xuống 9.24 nhưng vẫn cao hơn các khu vực khác. Khi giấu giới của 147 hồ sơ, DI có cận [0.87, 1.00]. Các đầu ra và giới hạn diễn giải nằm tại `ngay-10/lab-10-phan-b/tra-loi.md`; đây không phải bằng chứng đã đạt kiểm định vận hành độc lập.
 - Rủi ro lặp lại thiên lệch lịch sử từ nhãn: vì `ket_qua` là quyết định cũ của nhân viên tuyển dụng vốn khắt khe hơn với ứng viên ở `TINH_LAN_CAN`, việc dùng `PPV` hay độ chính xác so với nhãn cũ để từ chối cải tiến công bằng sẽ duy trì bất lợi địa lý không gắn với kỹ năng lái xe.
 - Đạt ngưỡng sàng lọc `DI >= 0.80` không đồng nghĩa mô hình công bằng tuyệt đối hay tự động hợp pháp theo Bộ luật Lao động 2019, Luật Trí tuệ nhân tạo 134/2025 và EU AI Act: v2 vẫn phát sinh đánh đổi ở `EO` nhóm tuổi (`0.16`) và `PP` khu vực (`0.23`), đồng thời cần tiếp tục kiểm tra các nhóm giao thoa (giới tính × khu vực) để không bỏ sót nhóm thiểu số kép.
 - Xử lý dữ liệu nhạy cảm có giới hạn mục đích: giới tính, tuổi và tình trạng hôn nhân không được dùng làm căn cứ chấm điểm tuyển dụng mà chỉ lưu tách biệt có phân quyền để đo và sửa thiên lệch (phù hợp nguyên tắc bảo vệ dữ liệu cá nhân và tinh thần Điều 4a EU AI Act sửa đổi bởi Quy định 2026/1744); mọi quyết định ảnh hưởng đến việc làm phải giải thích được bằng lý do công việc cụ thể mà ứng viên có thể tự cải thiện.

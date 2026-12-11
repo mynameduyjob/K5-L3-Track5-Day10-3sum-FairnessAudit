@@ -1,12 +1,16 @@
 ma,he_thong,la_ai,muc_dich,du_lieu,loai_quyet_dinh,nguoi_bi_anh_huong,muc_tac_dong,nguoi_can_thiep,owner
-A01,Ước tính thời gian đến (ETA),CO,Báo khách số phút xe tới,"Hành trình 18 tháng, GPS, thời tiết",TU_DONG,Khách hàng,THAP,,Giám đốc Sản phẩm khách hàng
-A02,Giá cao điểm,KHONG,,,,,,,
-A03,Gợi ý điểm đến,CO,Gợi ý điểm đến khi khách mở app,Lịch sử chuyến của từng khách,TU_DONG,Khách hàng,THAP,,Giám đốc Sản phẩm khách hàng
-A04,Khóa tài khoản sau 5 lần sai mật khẩu,KHONG,,,,,,,
-A05,Phát hiện cuốc xe gian lận,CO,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận","GPS, thời gian, thanh toán",TU_DONG,"Tài xế, khách hàng",CAO,"Nhóm Xử lý khiếu nại tài xế, xem lại trong 24 giờ",Trưởng phòng Quản lý rủi ro
-A06,Chatbot hỗ trợ khách,CO,Trả lời câu hỏi thường gặp,"Kho câu hỏi, chính sách giá, lịch sử hội thoại",TU_DONG,Khách hàng,TRUNG_BINH,Nhân viên chăm sóc khách hàng nhận chuyển tiếp,Giám đốc Chăm sóc khách hàng
-A07,Từ chối hồ sơ tài xế trên 60 tuổi,KHONG,,,,,,,
-A08,Điểm an toàn lái xe (SafeScore),CO,"Xếp hạng an toàn, ảnh hưởng thưởng và kỷ luật","Phanh gấp, tăng tốc, tốc độ từ app tài xế",HO_TRO,Tài xế,CAO,Trưởng nhóm Vận hành tài xế,Giám đốc Vận hành tài xế
-A09,Thưởng đủ 40 chuyến mỗi tuần,KHONG,,,,,,,
-A10,Duyệt nhanh hồ sơ tài xế (DriverFast),CO,Đề xuất duyệt hay từ chối hồ sơ ứng tuyển,Hồ sơ ứng tuyển 2025–2026 có đồng ý (977 hồ sơ),HO_TRO,Ứng viên tài xế,CAO,Nhân viên tuyển dụng quyết định cuối,Trưởng phòng Tuyển dụng tài xế
-A11,"Xác thực khuôn mặt tài xế (FaceCheck, Ngày 6)",CO,Đối chiếu khuôn mặt trước ca làm,"Ảnh khuôn mặt, ảnh hồ sơ",TU_DONG,Tài xế,CAO,Trưởng nhóm Vận hành tài xế mở khóa thủ công,Giám đốc Vận hành tài xế
+A01,Ước tính thời gian đến (ETA),CO,Dự đoán số phút đến,"18 tháng hành trình, giờ, tuyến, thời tiết",TU_DONG,"Hành khách, tài xế",THAP,,Trưởng khối Vận hành
+A02,Giá cao điểm,KHONG,Nhân hệ số cước khi cầu vượt cung,Số yêu cầu và số tài xế rảnh,TU_DONG,Hành khách,TRUNG_BINH,Trưởng khối Vận hành,Trưởng khối Vận hành
+A03,Gợi ý điểm đến,CO,Xếp hạng điểm đến cho từng khách,Lịch sử chuyến của khách,TU_DONG,Hành khách,THAP,,Trưởng khối Vận hành
+A04,Khóa tài khoản sau 5 lần nhập sai,KHONG,Chống dò mật khẩu,Số lần nhập sai,TU_DONG,Người dùng app,TRUNG_BINH,Giám đốc An toàn thông tin,Giám đốc An toàn thông tin
+A05,Phát hiện cuốc xe gian lận,CO,Chấm điểm bất thường để tạm giữ tiền,"GPS, thời gian, thanh toán",TU_DONG,Tài xế,CAO,Chuyên viên rủi ro xem lại khiếu nại trong 24 giờ,Trưởng phòng Quản lý rủi ro và Gian lận
+A06,Chatbot hỗ trợ khách và tài xế,CO,Trả lời tự động từ kho câu hỏi thường gặp,"Nội dung chat, số điện thoại, mã tài xế",TU_DONG,"Hành khách, tài xế",TRUNG_BINH,Nhân viên trực nhận chuyển tiếp,Trưởng phòng Chăm sóc khách hàng
+A07,Từ chối hồ sơ tài xế trên 60 tuổi,KHONG,Tự loại hồ sơ theo năm sinh,Ngày sinh,TU_DONG,Ứng viên tài xế,CAO,Trưởng phòng Tuyển dụng tài xế,Trưởng phòng Tuyển dụng tài xế
+A08,Điểm an toàn lái xe (SafeScore),CO,Chấm điểm để xét thưởng và xếp hạng,"Phanh gấp, tăng tốc, tốc độ theo mã tài xế",TU_DONG,Tài xế,CAO,Giám đốc Vận hành tài xế duyệt phúc khảo,Giám đốc Vận hành tài xế
+A09,Thưởng đủ 40 chuyến mỗi tuần,KHONG,Cộng thưởng cố định,Số chuyến,TU_DONG,Tài xế,TRUNG_BINH,Giám đốc Vận hành tài xế,Giám đốc Vận hành tài xế
+A10,"Duyệt nhanh hồ sơ tài xế (DriverFast, đề xuất)",CO,Gợi ý duyệt hoặc từ chối hồ sơ,"Hồ sơ ứng tuyển đã sàng lọc, điểm bài test, loại xe và số vi phạm; không dùng nam_kinh_nghiem trong phiên bản hiện tại theo Y5",HO_TRO,Ứng viên tài xế,CAO,Nhân viên tuyển dụng quyết định cuối,Trưởng phòng Tuyển dụng tài xế
+A11,FaceCheck xác minh khuôn mặt tài xế,CO,Chống cho mượn tài khoản,"Ảnh khuôn mặt, ảnh CCCD",TU_DONG,Tài xế,CAO,Giám đốc Vận hành tài xế phê chuẩn mở khóa,Giám đốc Vận hành tài xế
+A12,Trợ lý lập trình dạng tiện ích trình duyệt,CO,Gợi ý mã nguồn,"Mã nội bộ, có khi chuỗi kết nối CSDL",HO_TRO,CaseCo và người có dữ liệu trong CSDL,CAO,Lập trình viên,Giám đốc An toàn thông tin
+A13,ChatMau bản web miễn phí,CO,"Viết quảng cáo, tóm tắt phản hồi",Phản hồi khách kèm tên và số điện thoại,HO_TRO,Khách hàng,CAO,Nhân viên Marketing duyệt nội dung,Giám đốc Marketing
+A14,Trình dịch AI trực tuyến,CO,Dịch hợp đồng,Toàn văn hợp đồng có thông tin đối tác,HO_TRO,"Đối tác nước ngoài, CaseCo",TRUNG_BINH,Chuyên viên pháp chế,Trưởng phòng Pháp chế
+A15,Ghi biên bản họp tự động (dùng thử),CO,Ghi âm và tóm tắt họp,Ghi âm có thông tin nhân sự,HO_TRO,Nhân viên dự họp,CAO,Người chủ trì họp duyệt biên bản,Giám đốc Nhân sự
