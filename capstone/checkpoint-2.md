@@ -6,7 +6,7 @@
 |---|---|---|
 | Danh mục AI (Ngày 7) | capstone/khung-ai/danh-muc-ai.csv | Đã có 11 hệ thống AI và 4 quy tắc không phải AI; A10 có chủ nghiệp vụ Trưởng phòng Tuyển dụng tài xế, tác động CAO, quyết định HO_TRO. |
 | Xếp loại rủi ro theo hai luật (Ngày 8) | capstone/khung-ai/xep-loai-rui-ro.csv | Bản phân loại tình huống lab ghi A05, A08, A10 là CAO theo EU và THAP theo Việt Nam; cần Pháp chế xác nhận trước vận hành thực tế. |
-| Sổ đăng ký AI và chính sách AI (Ngày 9) | capstone/khung-ai/so-dang-ky-ai.csv, capstone/khung-ai/chinh-sach-ai.md | Đủ 11 hệ thống, 4 CAP_3 và 7 CAP_2, chính sách 9 mục; A10 CHO_PHE_DUYET, kiểm định độc lập CHUA; A05 có kế hoạch khắc phục, chưa có bằng chứng hoàn tất. |
+| Sổ đăng ký AI và chính sách AI (Ngày 9) | capstone/khung-ai/so-dang-ky-ai.csv, capstone/khung-ai/chinh-sach-ai.md | Đủ 11 hệ thống, 4 CAP_3 và 7 CAP_2, chính sách 9 mục; A10 CHO_PHE_DUYET, kiểm định kỹ thuật tháng 2026-12 nhưng chưa có `EV-KD` độc lập đã ký; A05 có kế hoạch khắc phục, chưa có bằng chứng hoàn tất. |
 | DPIA (Ngày 6) | capstone/dpia-nhap.md; fork Ngày 6: ngay-06/dpia.md | Bản nháp tại chỗ đánh giá Gợi ý điểm đến, bản ở fork Ngày 6 đánh giá FaceCheck/SafeScore; chưa có DPIA riêng đã phê duyệt cho A10. |
 | Đánh giá tác động AI (Ngày 9) | capstone/khung-ai/danh-gia-tac-dong.md | Ba tác hại có biện pháp cùng chủ nghiệp vụ; đã phân biệt đề xuất tự động từ chối Ngày 9 với mô hình giảm thiểu v2 Ngày 10, giữ KHONG_CHAP_NHAN. |
 | Kiểm định công bằng (Ngày 10) | ngay-10/kiem-dinh.md; ngay-10/lab-10-phan-b/tra-loi.md | v2 có DI từng chiều 0.99/0.84/0.96 nhưng giao thoa Nữ × NOI_THANH chỉ 0.78, KTC [0.54, 1.15]; Phần B đã điền, thẻ vai bổ sung sau thực nghiệm được ghi rõ. |
@@ -19,7 +19,7 @@ Các biểu mẫu có phạm vi khác nhau: danh mục ghi tác động, bảng 
 | Thông tin | danh-muc-ai.csv | xep-loai-rui-ro.csv | so-dang-ky-ai.csv | danh-gia-tac-dong.md | model-card.md | Khớp? |
 |---|---|---|---|---|---|---|
 | Chủ hệ thống | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế, sở hữu ba biện pháp | Trưởng phòng Tuyển dụng tài xế | CO |
-| Mức rủi ro (bậc EU, mức Việt Nam, cấp nội bộ) | Tác động CAO; HO_TRO; không có cột bậc pháp lý | EU CAO, VN THAP; không có cột cấp nội bộ | EU CAO, VN THAP, CAP_3; CHO_PHE_DUYET, CHUA kiểm định | EU CAO, VN THAP, CAP_3; rủi ro còn lại cao | EU CAO, VN THAP, CAP_3; CHO_PHE_DUYET | CO |
+| Mức rủi ro (bậc EU, mức Việt Nam, cấp nội bộ) | Tác động CAO; HO_TRO; không có cột bậc pháp lý | EU CAO, VN THAP; không có cột cấp nội bộ | EU CAO, VN THAP, CAP_3; CHO_PHE_DUYET, kiểm định kỹ thuật 2026-12, chưa có EV-KD độc lập | EU CAO, VN THAP, CAP_3; rủi ro còn lại cao | EU CAO, VN THAP, CAP_3; CHO_PHE_DUYET | CO |
 | Tác hại hay chỉ số công bằng chính | Ảnh hưởng cơ hội tuyển dụng, nhân viên quyết định cuối, chưa dùng kinh nghiệm theo Y5 | Sàng lọc ứng viên có rủi ro phân biệt đối xử | Đề xuất duyệt hoặc từ chối; chưa phê duyệt | Mất cơ hội việc làm, chênh lệch nhóm, thiếu giải thích; DI tối thiểu 0.80, kết quả v2 0.99/0.84/0.96; KHONG_CHAP_NHAN | DI chính >= 0.80, v2 0.99/0.84/0.96; EO tuổi 0.16, PP khu vực 0.23; TRA_LAI | CO |
 
 ## Điểm yếu nhất nhóm tự thấy
